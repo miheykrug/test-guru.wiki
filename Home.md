@@ -1,3 +1,2 @@
 Welcome to the test-guru wiki!
-
-![](file:///home/miheykrug/thinknetica/Test-guru%20DB%20Diagram.jpg)
+![](https://cloclo44.cloud.mail.ru/thumb/xw1/P_20170418_171455.jpg?x-email=miheykrug%40mail.ru)
